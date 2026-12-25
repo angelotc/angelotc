@@ -1,3 +1,3 @@
 # Hi, I'm Angelo.
 
-Dabbling in healthcare, agentic systems, k3s and some open source 
+Dabbling in healthcare, evals, k3s and some open source 
